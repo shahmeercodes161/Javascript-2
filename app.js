@@ -6,7 +6,7 @@ let array = ["junk", "crew", "tools", "error", "fuel", "noise",
  "oxygen", "spare parts", "debris", "lab equipment"]
 
 let fixed_station=array.slice(1,10)
-console.log(fixed_station);
+alert(fixed_station);
 
 array.shift();
 array.splice(2, 1);
@@ -15,5 +15,5 @@ array.splice(4, 1);
 array.push("supplies","oxygen")
 array.splice(5,3)
 array.splice(6,1)
-console.log(array);
+alert(array);
 
